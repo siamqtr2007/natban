@@ -12,10 +12,10 @@ Read the docs: https://natban.web.app/docs/
 
 Follow Natban on social media:
 
-- Facebook: https://www.facebook.com/share/1FTEN9HLdj/
-- Instagram: https://www.instagram.com/natban__
-- X: https://x.com/natbanw4un
-- TikTok: https://www.tiktok.com/@natbabaqxzx
-- LinkedIn: https://www.linkedin.com/in/natban-4782a542a
-- Reddit: https://www.reddit.com/user/Natban__/
-- YouTube: https://www.youtube.com/@Natban-siam
+- Facebook: <https://www.facebook.com/share/1FTEN9HLdj/>
+- Instagram: <https://www.instagram.com/natban__>
+- X: <https://x.com/natbanw4un>
+- TikTok: <https://www.tiktok.com/@natbabaqxzx>
+- LinkedIn: <https://www.linkedin.com/in/natban-4782a542a>
+- Reddit: <https://www.reddit.com/user/Natban__/>
+- YouTube: <https://www.youtube.com/@Natban-siam>
